@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "oig-leie"
+version = "0.1.0"
+description = "Python client for screening against the public OIG LEIE healthcare exclusion list."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Giles-Evan Mboumi" }]
+keywords = [
+    "oig",
+    "leie",
+    "healthcare",
+    "exclusion",
+    "credentialing",
+    "compliance",
+    "sanctions-screening",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/gm4prezi/oig-leie"
+Repository = "https://github.com/gm4prezi/oig-leie"
+
+[project.scripts]
+oig-leie-mcp = "oig_leie.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["oig_leie"]
+
+[tool.hatch.build.targets.sdist]
+include = ["oig_leie", "tests", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
