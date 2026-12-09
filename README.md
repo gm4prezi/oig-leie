@@ -148,3 +148,11 @@ This project is not affiliated with or endorsed by the HHS Office of Inspector
 General. It is a convenience client over publicly published data. Always follow
 OIG guidance and your own compliance program when screening and verifying
 matches.
+
+## Related Open-Data Resources
+
+- [OIG LEIE Exclusion Screening Guide (Rōvn)](https://rovn.to/oig-exclusion-check) - Operational walkthrough for pre-hire and monthly HHS OIG LEIE, SAM.gov, and state Medicaid exclusion checks.
+- [Rovnorg/healthcare-ops-mcp](https://github.com/Rovnorg/healthcare-ops-mcp) - MIT-licensed zero-auth MCP server covering CMS Medicare revalidation, NPPES v2.1, 51-jurisdiction licensing boards, 17 interstate compacts, and OIG/SNF compliance checklists.
+- [Rovnorg/us-healthcare-licensing-directory](https://github.com/Rovnorg/us-healthcare-licensing-directory) - Open MIT dataset of 51 US jurisdictions, 306 statutory renewal rules, and NP/PA collaborative practice citations.
+
+*Statutory notice: In accordance with 42 U.S.C. 1320b-10, this project and the linked resources are independent informational tools and are not affiliated with, endorsed by, or authorized by HHS, OIG, or CMS.*
